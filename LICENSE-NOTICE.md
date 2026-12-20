@@ -1,6 +1,6 @@
 # Third-Party Notices
 
-`replicate-everything` is licensed under the MIT License (see [LICENSE](LICENSE)). It synthesizes original cross-domain reverse-engineering doctrine and workflows inspired by public practitioner skills and research (attribution does not imply endorsement):
+`replicate-everything` is licensed under the MIT + NO CLAUDE License (MITNC-1.0) (see [LICENSE](LICENSE)). It synthesizes original cross-domain reverse-engineering doctrine and workflows inspired by public practitioner skills and research (attribution does not imply endorsement):
 
 - `reverse-engineer-anything` (REA binary/runtime MCP workflow)
 - `reverse-engineer-media` (`the-last-studio`, MIT)
