@@ -1,7 +1,7 @@
 ---
 name: replicate-everything
 description: "Reverse-engineer and replicate any artifact—video, website, UI taste, product, software binary, SEO/AEO, growth, marketing, writing, or physical design—into measured DNA, mechanisms, and original rebuilds. Not for ordinary source-repo reading."
-license: MIT
+license: MIT + NO CLAUDE License (MITNC-1.0)
 metadata:
   author: edsmashd
   version: "2.0.0"

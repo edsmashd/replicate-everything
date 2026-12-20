@@ -34,4 +34,4 @@ python tests/test_verify_re_dossier.py -v
 
 ## License
 
-MIT — see [LICENSE](LICENSE) and [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
+This project is licensed under the MIT + NO CLAUDE License (MITNC-1.0) — see [LICENSE](LICENSE) and [LICENSE-NOTICE.md](LICENSE-NOTICE.md).
